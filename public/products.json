@@ -1,0 +1,7 @@
+
+  [
+    { "id": 1, "name": "Compression Shirt", "price": 30 },
+    { "id": 2, "name": "Hoodie", "price": 45 },
+    { "id": 3, "name": "Sweatpants", "price": 35 },
+    { "id": 4, "name": "Tank Top", "price": 25 }
+]
